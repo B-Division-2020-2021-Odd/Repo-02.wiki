@@ -1,32 +1,31 @@
-# 1. Pertinent Information
-
-## ********AUTOMATIC SEMI SOLID DISPENSING MACHINE 
+# 1. 𝐏𝐞𝐫𝐭𝐢𝐧𝐞𝐧𝐭 𝐈𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧
+ 
+## 𝗔𝗨𝗧𝗢𝗠𝗔𝗧𝗜𝗖 𝗦𝗘𝗠𝗜 𝗦𝗢𝗟𝗜𝗗 𝗗𝗜𝗦𝗣𝗘𝗡𝗦𝗜𝗡𝗚 𝗠𝗔𝗖𝗛𝗜𝗡𝗘
 --------------------------------------------------------------------------------------------------
  ## NEED  STATEMENT 
-      There are many semi solid which we use in our daily life starting from tooth paste ,
-      ointment to ketchups. An engineer is enthusiastic in making a machine which dispenses 
-      these things without any human intervention.
+      𝐓𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐦𝐚𝐧𝐲 𝐬𝐞𝐦𝐢 𝐬𝐨𝐥𝐢𝐝 𝐰𝐡𝐢𝐜𝐡 𝐰𝐞 𝐮𝐬𝐞 𝐢𝐧 𝐨𝐮𝐫 𝐝𝐚𝐢𝐥𝐲 𝐥𝐢𝐟𝐞 𝐬𝐭𝐚𝐫𝐭𝐢𝐧𝐠 𝐟𝐫𝐨𝐦 𝐭𝐨𝐨𝐭𝐡 𝐩𝐚𝐬𝐭𝐞 ,
+      𝐨𝐢𝐧𝐭𝐦𝐞𝐧𝐭 𝐭𝐨 𝐤𝐞𝐭𝐜𝐡𝐮𝐩𝐬. 𝐀𝐧 𝐞𝐧𝐠𝐢𝐧𝐞𝐞𝐫 𝐢𝐬 𝐞𝐧𝐭𝐡𝐮𝐬𝐢𝐚𝐬𝐭𝐢𝐜 𝐢𝐧 𝐦𝐚𝐤𝐢𝐧𝐠 𝐚 𝐦𝐚𝐜𝐡𝐢𝐧𝐞 𝐰𝐡𝐢𝐜𝐡 𝐝𝐢𝐬𝐩𝐞𝐧𝐬𝐞𝐬 
+      𝐭𝐡𝐞𝐬𝐞 𝐭𝐡𝐢𝐧𝐠𝐬 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐚𝐧𝐲 𝐡𝐮𝐦𝐚𝐧 𝐢𝐧𝐭𝐞𝐫𝐯𝐞𝐧𝐭𝐢𝐨𝐧.
 
-### INTRODUCTION 
----------------------------------------------------------------------------------------------------
-     Automatic machine is nothing but a machine which  works without human intervention.
-     AUTOMATIC SEMI SOLID KETCHUP DISPENSER is a machine that dispenses ketchup on desired product
-     to a certain amount of time.
-
+### 𝗜𝗡𝗧𝗥𝗢𝗗𝗨𝗖𝗧𝗜𝗢𝗡
+ ---------------------------------------------------------------------------------------------------
+     𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗰 𝗺𝗮𝗰𝗵𝗶𝗻𝗲 𝗶𝘀 𝗻𝗼𝘁𝗵𝗶𝗻𝗴 𝗯𝘂𝘁 𝗮 𝗺𝗮𝗰𝗵𝗶𝗻𝗲 𝘄𝗵𝗶𝗰𝗵  𝘄𝗼𝗿𝗸𝘀 𝘄𝗶𝘁𝗵𝗼𝘂𝘁 𝗵𝘂𝗺𝗮𝗻 𝗶𝗻𝘁𝗲𝗿𝘃𝗲𝗻𝘁𝗶𝗼𝗻.
+     𝗔𝗨𝗧𝗢𝗠𝗔𝗧𝗜𝗖 𝗦𝗘𝗠𝗜 𝗦𝗢𝗟𝗜𝗗 𝗞𝗘𝗧𝗖𝗛𝗨𝗣 𝗗𝗜𝗦𝗣𝗘𝗡𝗦𝗘𝗥 𝗶𝘀 𝗮 𝗺𝗮𝗰𝗵𝗶𝗻𝗲 𝘁𝗵𝗮𝘁 𝗱𝗶𝘀𝗽𝗲𝗻𝘀𝗲𝘀 𝗸𝗲𝘁𝗰𝗵𝘂𝗽 𝗼𝗻 𝗱𝗲𝘀𝗶𝗿𝗲𝗱 𝗽𝗿𝗼𝗱𝘂𝗰𝘁
+     𝘁𝗼 𝗮 𝗰𝗲𝗿𝘁𝗮𝗶𝗻 𝗮𝗺𝗼𝘂𝗻𝘁 𝗼𝗳 𝘁𝗶𝗺𝗲.
     
-#### INFORMATION REGARDING AUTOMATIC SEMI SOLID KETCHUP DISPENSER 
+#### 𝗜𝗡𝗙𝗢𝗥𝗠𝗔𝗧𝗜𝗢𝗡 𝗥𝗘𝗚𝗔𝗥𝗗𝗜𝗡𝗚 𝗔𝗨𝗧𝗢𝗠𝗔𝗧𝗜𝗖 𝗦𝗘𝗠𝗜 𝗦𝗢𝗟𝗜𝗗 𝗞𝗘𝗧𝗖𝗛𝗨𝗣 𝗗𝗜𝗦𝗣𝗘𝗡𝗦𝗘𝗥
 -------------------------------------------------------------------------------------------------------
-       This machine is dispensing ketchup when an object is placed in front of it.
-       This project is regarding an automatic ketchup dispensing machine,
-       in order to minimize the use of plastic in restaurants and cafes.
-       We also know that storing  food in plastic is too harmful for the human body and also to the atmosphere 
-       as it is non biodegradable. This is the main reason to build this project .
-       This project is mainly based on dispensing the ketchups irrespective of flavor,
-       and also the main aim is to build it user friendly, portable, ease of use, and also safety.
+       𝐓𝐡𝐢𝐬 𝐦𝐚𝐜𝐡𝐢𝐧𝐞 𝐢𝐬 𝐝𝐢𝐬𝐩𝐞𝐧𝐬𝐢𝐧𝐠 𝐤𝐞𝐭𝐜𝐡𝐮𝐩 𝐰𝐡𝐞𝐧 𝐚𝐧 𝐨𝐛𝐣𝐞𝐜𝐭 𝐢𝐬 𝐩𝐥𝐚𝐜𝐞𝐝 𝐢𝐧 𝐟𝐫𝐨𝐧𝐭 𝐨𝐟 𝐢𝐭.
+       𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐫𝐞𝐠𝐚𝐫𝐝𝐢𝐧𝐠 𝐚𝐧 𝐚𝐮𝐭𝐨𝐦𝐚𝐭𝐢𝐜 𝐤𝐞𝐭𝐜𝐡𝐮𝐩 𝐝𝐢𝐬𝐩𝐞𝐧𝐬𝐢𝐧𝐠 𝐦𝐚𝐜𝐡𝐢𝐧𝐞,
+       𝐢𝐧 𝐨𝐫𝐝𝐞𝐫 𝐭𝐨 𝐦𝐢𝐧𝐢𝐦𝐢𝐳𝐞 𝐭𝐡𝐞 𝐮𝐬𝐞 𝐨𝐟 𝐩𝐥𝐚𝐬𝐭𝐢𝐜 𝐢𝐧 𝐫𝐞𝐬𝐭𝐚𝐮𝐫𝐚𝐧𝐭𝐬 𝐚𝐧𝐝 𝐜𝐚𝐟𝐞𝐬.
+       𝐖𝐞 𝐚𝐥𝐬𝐨 𝐤𝐧𝐨𝐰 𝐭𝐡𝐚𝐭 𝐬𝐭𝐨𝐫𝐢𝐧𝐠  𝐟𝐨𝐨𝐝 𝐢𝐧 𝐩𝐥𝐚𝐬𝐭𝐢𝐜 𝐢𝐬 𝐭𝐨𝐨 𝐡𝐚𝐫𝐦𝐟𝐮𝐥 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐡𝐮𝐦𝐚𝐧 𝐛𝐨𝐝𝐲 𝐚𝐧𝐝 𝐚𝐥𝐬𝐨 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐭𝐦𝐨𝐬𝐩𝐡𝐞𝐫𝐞 
+       𝐚𝐬 𝐢𝐭 𝐢𝐬 𝐧𝐨𝐧 𝐛𝐢𝐨𝐝𝐞𝐠𝐫𝐚𝐝𝐚𝐛𝐥𝐞. 𝐓𝐡𝐢𝐬 𝐢𝐬 𝐭𝐡𝐞 𝐦𝐚𝐢𝐧 𝐫𝐞𝐚𝐬𝐨𝐧 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 .
+       𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐦𝐚𝐢𝐧𝐥𝐲 𝐛𝐚𝐬𝐞𝐝 𝐨𝐧 𝐝𝐢𝐬𝐩𝐞𝐧𝐬𝐢𝐧𝐠 𝐭𝐡𝐞 𝐤𝐞𝐭𝐜𝐡𝐮𝐩𝐬 𝐢𝐫𝐫𝐞𝐬𝐩𝐞𝐜𝐭𝐢𝐯𝐞 𝐨𝐟 𝐟𝐥𝐚𝐯𝐨𝐫,
+       𝐚𝐧𝐝 𝐚𝐥𝐬𝐨 𝐭𝐡𝐞 𝐦𝐚𝐢𝐧 𝐚𝐢𝐦 𝐢𝐬 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐢𝐭 𝐮𝐬𝐞𝐫 𝐟𝐫𝐢𝐞𝐧𝐝𝐥𝐲, 𝐩𝐨𝐫𝐭𝐚𝐛𝐥𝐞, 𝐞𝐚𝐬𝐞 𝐨𝐟 𝐮𝐬𝐞, 𝐚𝐧𝐝 𝐚𝐥𝐬𝐨 𝐬𝐚𝐟𝐞𝐭𝐲.
 
-PROBLEM DEFINITION PHASE 1;To build a automatic semi solid dispensing machine which is reliable, portable, hygienic, user-friendly. 
-
-##### QUESTION AND ANSWERS
+𝗣𝗥𝗢𝗕𝗟𝗘𝗠 𝗗𝗘𝗙𝗜𝗡𝗜𝗧𝗜𝗢𝗡 𝗣𝗛𝗔𝗦𝗘 𝟭;𝗧𝗼 𝗯𝘂𝗶𝗹𝗱 𝗮 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗰 𝘀𝗲𝗺𝗶 𝘀𝗼𝗹𝗶𝗱 𝗱𝗶𝘀𝗽𝗲𝗻𝘀𝗶𝗻𝗴 𝗺𝗮𝗰𝗵𝗶𝗻𝗲 𝘄𝗵𝗶𝗰𝗵 𝗶𝘀 𝗿𝗲𝗹𝗶𝗮𝗯𝗹𝗲, 𝗽𝗼𝗿𝘁𝗮𝗯𝗹𝗲, 𝗵𝘆𝗴𝗶𝗲𝗻𝗶𝗰, 𝘂𝘀𝗲𝗿-𝗳𝗿𝗶𝗲𝗻𝗱𝗹𝘆.
+ 
+##### 𝗤𝗨𝗘𝗦𝗧𝗜𝗢𝗡 𝗔𝗡𝗗 𝗔𝗡𝗦𝗪𝗘𝗥𝗦
 ------------------------------------------------------------------------------------------------------------
 |SL.NO|QUESTION|ANSWER|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|--------|------|-----------------------------|
@@ -43,9 +42,9 @@ PROBLEM DEFINITION PHASE 1;To build a automatic semi solid dispensing machine wh
 |11|Machine should sense the hand or object| yes |function|
 |12|Machine should indicate ON\OFF| yes| function|
 
-PROBLEM DEFINITION PHASE 1;To build a automatic semi solid dispensing machine which is reliable, portable, hygienic, user-friendly. 
+𝗣𝗥𝗢𝗕𝗟𝗘𝗠 𝗗𝗘𝗙𝗜𝗡𝗜𝗧𝗜𝗢𝗡 𝗣𝗛𝗔𝗦𝗘 𝟭;𝗧𝗼 𝗯𝘂𝗶𝗹𝗱 𝗮 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗰 𝘀𝗲𝗺𝗶 𝘀𝗼𝗹𝗶𝗱 𝗱𝗶𝘀𝗽𝗲𝗻𝘀𝗶𝗻𝗴 𝗺𝗮𝗰𝗵𝗶𝗻𝗲 𝘄𝗵𝗶𝗰𝗵 𝗶𝘀 𝗿𝗲𝗹𝗶𝗮𝗯𝗹𝗲, 𝗽𝗼𝗿𝘁𝗮𝗯𝗹𝗲, 𝗵𝘆𝗴𝗶𝗲𝗻𝗶𝗰, 𝘂𝘀𝗲𝗿-𝗳𝗿𝗶𝗲𝗻𝗱𝗹𝘆.
 
-IDENTIFY CLIENTS OBJECTIVES;
+𝗜𝗗𝗘𝗡𝗧𝗜𝗙𝗬 𝗖𝗟𝗜𝗘𝗡𝗧𝗦 𝗢𝗕𝗝𝗘𝗖𝗧𝗜𝗩𝗘𝗦;
 ------------------------------------------------------------------------------------------------------------------
 *  Machine should be reliable and compact. 
 *  Machine should on electricity. 
@@ -53,20 +52,24 @@ IDENTIFY CLIENTS OBJECTIVES;
 *  Machine should dispense ketchup.
 *  Machine should not be noisy.
  
-PROBLEM DEFINITION PHASE 1;To build a automatic semi solid dispensing machine which is reliable, portable, hygienic, user-friendly. 
+𝗣𝗥𝗢𝗕𝗟𝗘𝗠 𝗗𝗘𝗙𝗜𝗡𝗜𝗧𝗜𝗢𝗡 𝗣𝗛𝗔𝗦𝗘 𝟭;𝗧𝗼 𝗯𝘂𝗶𝗹𝗱 𝗮 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗰 𝘀𝗲𝗺𝗶 𝘀𝗼𝗹𝗶𝗱 𝗱𝗶𝘀𝗽𝗲𝗻𝘀𝗶𝗻𝗴 𝗺𝗮𝗰𝗵𝗶𝗻𝗲 𝘄𝗵𝗶𝗰𝗵 𝗶𝘀 𝗿𝗲𝗹𝗶𝗮𝗯𝗹𝗲, 𝗽𝗼𝗿𝘁𝗮𝗯𝗹𝗲, 𝗵𝘆𝗴𝗶𝗲𝗻𝗶𝗰, 𝘂𝘀𝗲𝗿-𝗳𝗿𝗶𝗲𝗻𝗱𝗹𝘆.
 
- IDENTIFY CLIENTS CONSTRAINTS;
+𝐈𝐃𝐄𝐍𝐓𝐈𝐅𝐘 𝐂𝐋𝐈𝐄𝐍𝐓𝐒 𝐂𝐎𝐍𝐒𝐓𝐑𝐀𝐈𝐍𝐓𝐒;
  ------------------------------------------------------------------------------------------------------------------
 * Budget of machine should not exceed 4500Rs.
 * Machine should store at least 2liters of ketchup in it.
 * Machine should dispense 5ml of ketchup at once when object is sensed.
 * Machine should be built in 3 months.
 
-PROBLEM DEFINITION PHASE 1;To build a automatic semi solid dispensing machine which is reliable, portable, hygienic, user-friendly. 
+𝗣𝗥𝗢𝗕𝗟𝗘𝗠 𝗗𝗘𝗙𝗜𝗡𝗜𝗧𝗜𝗢𝗡 𝗣𝗛𝗔𝗦𝗘 𝟭;𝗧𝗼 𝗯𝘂𝗶𝗹𝗱 𝗮 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗰 𝘀𝗲𝗺𝗶 𝘀𝗼𝗹𝗶𝗱 𝗱𝗶𝘀𝗽𝗲𝗻𝘀𝗶𝗻𝗴 𝗺𝗮𝗰𝗵𝗶𝗻𝗲 𝘄𝗵𝗶𝗰𝗵 𝗶𝘀 𝗿𝗲𝗹𝗶𝗮𝗯𝗹𝗲, 𝗽𝗼𝗿𝘁𝗮𝗯𝗹𝗲, 𝗵𝘆𝗴𝗶𝗲𝗻𝗶𝗰, 𝘂𝘀𝗲𝗿-𝗳𝗿𝗶𝗲𝗻𝗱𝗹𝘆.
 
-IDENTIFY CLIENTS FUNCTIONS.
+𝗜𝗗𝗘𝗡𝗧𝗜𝗙𝗬 𝗖𝗟𝗜𝗘𝗡𝗧𝗦 𝗙𝗨𝗡𝗖𝗧𝗜𝗢𝗡𝗦.
 -------------------------------------------------------------------------------------------------------------------
 * Machine should sense the object.
 * Machine should dispense ketchup.
 * Machine should display light while dispensing.
 * Machine should indicate when ketchup is low.
+
+
+
+
