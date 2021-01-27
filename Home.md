@@ -1,4 +1,6 @@
-# AUTOMATIC SEMI SOLID DISPENSING MACHINE 
+# 1. Pertinent Information
+
+## ********AUTOMATIC SEMI SOLID DISPENSING MACHINE 
 --------------------------------------------------------------------------------------------------
  ## NEED  STATEMENT 
       There are many semi solid which we use in our daily life starting from tooth paste ,
@@ -6,7 +8,7 @@
       these things without any human intervention.
 
 ### INTRODUCTION 
-------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
      Automatic machine is nothing but a machine which  works without human intervention.
      AUTOMATIC SEMI SOLID KETCHUP DISPENSER is a machine that dispenses ketchup on desired product
      to a certain amount of time.
@@ -28,7 +30,7 @@ PROBLEM DEFINITION PHASE 1;To build a automatic semi solid dispensing machine wh
 ------------------------------------------------------------------------------------------------------------
 |SL.NO|QUESTION|ANSWER|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|--------|------|-----------------------------|
-|1|What do you want to dispense| ketchup |objective|
+|1|What do you want to Dispense| ketchup |objective|
 |2|machine should be reliable and hygienic| yes| objective
 |3|What is size of product you prefer| portable and compact |objective|
 |4|Machine should not be noisy | Okay| objective|  
